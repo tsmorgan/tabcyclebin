@@ -1,15 +1,15 @@
 /* ─── Custom properties ───────────────────────────────────────────────────── */
 
 :root {
-  --color-bg: #f8f8f8;
+  --color-bg: #f5f7fc;
   --color-surface: #ffffff;
-  --color-border: #e2e4e9;
-  --color-border-light: #eef0f3;
+  --color-border: #dce4f1;
+  --color-border-light: #edf2fa;
   --color-text: #1a1d23;
-  --color-text-muted: #6b7280;
+  --color-text-muted: #5f697d;
   --color-text-dim: #9ca3af;
-  --color-accent: #3b5bdb;
-  --color-accent-hover: #2f4ac5;
+  --color-accent: #4a7bc8;
+  --color-accent-hover: #3f6bb1;
   --color-danger: #c92a2a;
   --color-danger-hover: #b02020;
   --color-danger-bg: #fff5f5;
@@ -33,15 +33,15 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: #111318;
-    --color-surface: #1c1f26;
-    --color-border: #2e3240;
-    --color-border-light: #252833;
+    --color-bg: #101620;
+    --color-surface: #182131;
+    --color-border: #2b3a53;
+    --color-border-light: #223047;
     --color-text: #e8eaf0;
-    --color-text-muted: #9099b0;
+    --color-text-muted: #96a6c5;
     --color-text-dim: #5c6478;
-    --color-accent: #7c9ff0;
-    --color-accent-hover: #90aff5;
+    --color-accent: #81a8ec;
+    --color-accent-hover: #95b7f1;
     --color-danger: #f87171;
     --color-danger-hover: #fc8888;
     --color-danger-bg: #2a1616;
@@ -76,6 +76,9 @@ html {
 
 body {
   min-height: 100vh;
+  background:
+    radial-gradient(1100px 380px at 20% -120px, rgba(74, 123, 200, 0.12), transparent 65%),
+    var(--color-bg);
 }
 
 a {
@@ -119,11 +122,25 @@ a:focus-visible {
   margin-bottom: 28px;
 }
 
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 6px;
+}
+
 .page-header h1 {
   font-size: 1.75rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
+  color: var(--color-accent);
 }
 
 .subtitle {
