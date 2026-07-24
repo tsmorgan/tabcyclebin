@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TabCycleBin</title>
+        <link rel="stylesheet" href="archive.css">
+    </head>
+    <body>
+
+        <!-- Top-level error / info banner -->
+        <div id="messageBanner" class="message-banner" hidden role="alert" aria-live="polite"></div>
+
+        <div class="page-wrapper">
+
+            <header class="page-header">
+                <h1>TabCycleBin</h1>
+                <p class="subtitle">Tabs are automatically deleted after 30 days</p>
+            </header>
+
+            <div class="controls-bar">
+                <span id="tabCount" class="tab-count" aria-live="polite">Loading…</span>
+
+                <div class="controls-actions">
+                    <div class="date-delete-group">
+                        <label for="deleteBefore" class="sr-only">Delete everything saved before</label>
+                        <span class="date-label" aria-hidden="true">Delete saved before</span>
+                        <input type="date" id="deleteBefore" aria-label="Delete everything saved before this date">
+                        <button id="deleteBeforeBtn" class="btn btn-danger-outline" disabled>Delete</button>
+                    </div>
+                    <button id="deleteAllBtn" class="btn btn-danger">Delete everything</button>
+                </div>
+            </div>
+
+            <main id="batchList" aria-label="Saved tab batches"></main>
+
+            <div id="emptyState" class="empty-state" hidden>
+                <p>No tabs saved yet.</p>
+                <p class="empty-hint">Press <kbd>⇧⌘O</kbd> (or the toolbar button) to save all unpinned tabs in the current window.</p>
+            </div>
+
+        </div>
+
+        <!-- Confirmation dialog -->
+        <dialog id="confirmDialog" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+            <h2 id="confirmTitle" class="dialog-title">Are you sure?</h2>
+            <p id="confirmMessage" class="dialog-message"></p>
+            <div class="dialog-buttons">
+                <button id="confirmCancel" class="btn btn-secondary" autofocus>Cancel</button>
+                <button id="confirmOk" class="btn btn-danger">Delete</button>
+            </div>
+        </dialog>
+
+        <script type="module" src="archive.js"></script>
+    </body>
+</html>

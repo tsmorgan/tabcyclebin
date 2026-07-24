@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "TabCycleBin",
+  "version": "1.0.0",
+  "description": "A temporary recycle bin for browser tabs. Saves all unpinned tabs and automatically deletes them after 30 days.",
+
+  "permissions": ["tabs", "storage", "alarms"],
+
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+
+  "action": {
+    "default_title": "TabCycleBin – Save all unpinned tabs",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "commands": {
+    "trash-tabs": {
+      "suggested_key": {
+        "mac": "Shift+Command+O",
+        "default": "Ctrl+Shift+O"
+      },
+      "description": "Save all unpinned tabs to TabCycleBin"
+    }
+  }
+}
