@@ -8,10 +8,10 @@
   --color-text: #1a1d23;
   --color-text-muted: #5f697d;
   --color-text-dim: #9ca3af;
-  --color-accent: #4a7bc8;
+  --color-accent: rgba(0, 88, 200, 0.9);
   --color-accent-hover: #3f6bb1;
-  --color-danger: #c92a2a;
-  --color-danger-hover: #b02020;
+  --color-danger: rgba(255, 102, 34, 0.9);
+  --color-danger-hover: rgba(255, 102, 34, 0.6);
   --color-danger-bg: #fff5f5;
   --color-danger-border: #ffc9c9;
   --color-info-bg: #e8f4fd;
@@ -77,7 +77,11 @@ html {
 body {
   min-height: 100vh;
   background:
-    radial-gradient(1100px 380px at 20% -120px, rgba(74, 123, 200, 0.12), transparent 65%),
+    radial-gradient(
+      1100px 380px at 20% -120px,
+      rgba(74, 123, 200, 0.12),
+      transparent 65%
+    ),
     var(--color-bg);
 }
 
@@ -129,8 +133,8 @@ a:focus-visible {
 }
 
 .brand-icon {
-  width: 30px;
-  height: 30px;
+  width: 128px;
+  height: 128px;
   flex-shrink: 0;
   border-radius: 6px;
 }
